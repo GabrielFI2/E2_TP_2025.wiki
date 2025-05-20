@@ -3,7 +3,7 @@
 Este proyecto implementa un sistema modular desarrollado en y pruebas unitarias
  
 **Contenido de la documentación:**
-1. [Análisis del problema](URL)
+1. [Análisis del problema](https://github.com/GabrielFI2/E2_TP_2025/wiki/An%C3%A1lisis-del-problema#escenario)
 2. [Requerimientos](URL)
 3. [Modelado con diagrama UML](URL)
 4. [Diseño de subsistemas](URL)
