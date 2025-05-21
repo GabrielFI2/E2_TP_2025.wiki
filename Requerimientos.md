@@ -4,15 +4,9 @@
 
 - El sistema debe permitir registrar canciones con su nombre y duración.​
 
-- El sistema debe permitir crear ejercicios con su nombre, repeticiones, numero de series y tiempo de descanso.​
+- El sistema debe registrar las canciones en una lista y ordenarlas de menor a mayor respecto su duración.
 
-- El sistema debe permitir crear rutinas de entrenamiento (nombre, ejercicios, duración).​
-
-- El sistema debe permitir asignar una rutina y un entrenador a un usuario específico.​
-
-- El sistema debe permitir mostrar qué entrenador está asignado a cada usuario.​
-
-- El sistema debe permitir buscar usuarios, entrenadores y rutinas por su nombre.
+- El sistema debe mostrar las canciones previamente registradas.
 
 # 🔒Requerimientos no funcionales:
 
